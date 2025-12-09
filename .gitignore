@@ -1,0 +1,10 @@
+# Arquivos de sistema do IntelliJ (LIXO)
+.idea/
+*.iml
+
+# Arquivos compilados (LIXO)
+out/
+
+# Arquivos temporários do Mac/Windows
+.DS_Store
+Thumbs.db
